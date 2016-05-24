@@ -1,6 +1,3 @@
-
-## API documentation
-
 ### Users and authentication
 | Use case        | Node API               | Angular Svc Func |
 |-----------------|------------------------|------------------|
